@@ -267,3 +267,6 @@ alias clean="$DROPBOX/nim/_projects/clean_clipboard_text/simplify_clipboard_text
 
 # my Git stuff
 alias gm="$DROPBOX/python/mygit/menu.sh"               # gitmenu
+
+# when the icon layout gets f* up on my home machine
+alias vissza="cd $HOME/.config/xfce4/desktop && ./restore.sh"

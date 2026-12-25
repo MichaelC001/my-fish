@@ -21,6 +21,6 @@ function edit2 -d "Edit two files side by side"
 
     # micro -multiopen vsplit "$file_a" "$file_b"
 
-    # same effect with vim:
-    vim -O "$file_a" "$file_b"
+    # same effect with nvim:
+    nvim -O "$file_a" "$file_b"
 end

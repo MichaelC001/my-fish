@@ -2402,7 +2402,23 @@ Solution: convert the pages to images and group the images in a PDF file.
 
 In private mode history will not be persisted.
 
-### (60) pyeval: Evaluate an expression with Python
+### (60) proc: 
+
+[proc.fish](functions/proc.fish)
+
+```shell
+    $ proc moe
+    PID CPU% MEM% RAM_KB RUNNING_FOR COMMAND
+    1491265  1.1  0.0  19040       18:07 moe /home/jabba/.config/fish/functions/proc.fish
+
+    TOTAL: 1 processes | CPU%: 1.1 | MEM%: 0.0
+    RAM (sum of RAM_KB): 18.6 MB
+    RAM (real, shared counted once): 16.2 MB
+```
+
+Get detailed info about the resource usage of a process.
+
+### (61) pyeval: Evaluate an expression with Python
 
 [pyeval.fish](functions/pyeval.fish)
 
@@ -2423,7 +2439,7 @@ In private mode history will not be persisted.
 The input is evaluated with Python's `eval()`
 function, so BE CAREFUL what you pass to it!
 
-### (61) pyloc: Count Python lines of code (excluding .venv)
+### (62) pyloc: Count Python lines of code (excluding .venv)
 
 [pyloc.fish](functions/pyloc.fish)
 
@@ -2438,7 +2454,7 @@ function, so BE CAREFUL what you pass to it!
 Traverses the current directory recursively (excluding .venv),
 and counts Python lines of code.
 
-### (62) python3clean: Start the Python 3 REPL without the extra info line
+### (63) python3clean: Start the Python 3 REPL without the extra info line
 
 [python3clean.fish](functions/python3clean.fish)
 
@@ -2462,7 +2478,7 @@ This function removes it.
 
 Tip: this function has a long name so I suggest putting an alias on it.
 
-### (63) qj: QuickJump script
+### (64) qj: QuickJump script
 
 [qj.fish](functions/qj.fish)
 
@@ -2481,7 +2497,7 @@ Tip: this function has a long name so I suggest putting an alias on it.
 This is a launcher for my QJump project.
 Available here: https://github.com/jabbalaci/qjump
 
-### (64) r: Run a source code (compile and run)
+### (65) r: Run a source code (compile and run)
 
 [r.fish](functions/r.fish)
 
@@ -2495,7 +2511,7 @@ Available here: https://github.com/jabbalaci/qjump
 
 Takes a source code and runs it. It can be extended to support various languages.
 
-### (65) random-functions: Some random functions (so that you don't forget them)
+### (66) random-functions: Some random functions (so that you don't forget them)
 
 [random-functions.fish](functions/random-functions.fish)
 
@@ -2517,7 +2533,7 @@ How it works:
 * B: aliases
 * Print A\B (difference)
 
-### (66) re: Wake up the Dropbox client
+### (67) re: Wake up the Dropbox client
 
 [re.fish](functions/re.fish)
 
@@ -2530,7 +2546,7 @@ When I wake up a computer from suspend mode, sometimes the Dropbox client
 doesn't recognize that it should start synchronizing. With this script
 I can force it to start working.
 
-### (67) ren: Rename a file interactively
+### (68) ren: Rename a file interactively
 
 [ren.fish](functions/ren.fish)
 
@@ -2542,7 +2558,7 @@ I can force it to start working.
 
 It allows you to rename a file interactively.
 
-### (68) repo: Open the GitHub URL of the current project
+### (69) repo: Open the GitHub URL of the current project
 
 [repo.fish](functions/repo.fish)
 
@@ -2564,7 +2580,7 @@ The solution was to reinstall some packages:
 sudo pacman -Syu mesa vulkan-intel ibus
 ```
 
-### (69) resolution: Current resolution
+### (70) resolution: Current resolution
 
 [resolution.fish](functions/resolution.fish)
 
@@ -2575,7 +2591,7 @@ sudo pacman -Syu mesa vulkan-intel ibus
 
 Shows your current resolution.
 
-### (70) s: CD into /tmp/send
+### (71) s: CD into /tmp/send
 
 [s.fish](functions/s.fish)
 
@@ -2597,7 +2613,7 @@ it's easy to attach them), then delete them from `/tmp/send`.
 
 This script called `s` allows me to enter this folder with the speed of light.
 
-### (71) sort-info: Basic usage of the sort command
+### (72) sort-info: Basic usage of the sort command
 
 [sort-info.fish](functions/sort-info.fish)
 
@@ -2606,7 +2622,7 @@ This script called `s` allows me to enter this folder with the speed of light.
     # print some info about its basic usage
 ```
 
-### (72) sp: Show the current path or show the path of a given file
+### (73) sp: Show the current path or show the path of a given file
 
 [sp.fish](functions/sp.fish)
 
@@ -2632,7 +2648,7 @@ path to the clipboard.
 
 `sp.py` can be found here: https://github.com/jabbalaci/Bash-Utils/blob/master/sp.py
 
-### (73) subreddit: Number of subscribers of a subreddit
+### (74) subreddit: Number of subscribers of a subreddit
 
 [subreddit.fish](functions/subreddit.fish)
 
@@ -2641,7 +2657,7 @@ path to the clipboard.
     subscribers: 5,210
 ```
 
-### (74) timezones: List of valid timezones
+### (75) timezones: List of valid timezones
 
 [timezones.fish](functions/timezones.fish)
 
@@ -2654,7 +2670,7 @@ path to the clipboard.
 
 See also https://worldtimeapi.org/pages/examples .
 
-### (75) tokyo: Check the local time in Tokyo, Japan
+### (76) tokyo: Check the local time in Tokyo, Japan
 
 [tokyo.fish](functions/tokyo.fish)
 
@@ -2666,7 +2682,7 @@ See also https://worldtimeapi.org/pages/examples .
 
 Check the local time in Tokyo, Japan.
 
-### (76) top10dirs: Top 10 largest directories
+### (77) top10dirs: Top 10 largest directories
 
 [top10dirs.fish](functions/top10dirs.fish)
 
@@ -2681,7 +2697,7 @@ Check the local time in Tokyo, Japan.
 
 List the top 10 directories in the current folder in descending order by size.
 
-### (77) top10files: Top 10 largest files
+### (78) top10files: Top 10 largest files
 
 [top10files.fish](functions/top10files.fish)
 
@@ -2694,7 +2710,7 @@ List the top 10 directories in the current folder in descending order by size.
 
 List the top 10 files in the current folder (recursively) in descending order by size.
 
-### (78) tr-info: Basic usage of the tr command
+### (79) tr-info: Basic usage of the tr command
 
 [tr-info.fish](functions/tr-info.fish)
 
@@ -2703,7 +2719,7 @@ List the top 10 files in the current folder (recursively) in descending order by
     # print some info about its basic usage
 ```
 
-### (79) unixtime: Print the Unix epoch time
+### (80) unixtime: Print the Unix epoch time
 
 [unixtime.fish](functions/unixtime.fish)
 
@@ -2721,7 +2737,7 @@ since January 1, 1970.
 
 `unixtime2date` is the opposite.
 
-### (80) unixtime2date: Convert Unix epoch time to normal date
+### (81) unixtime2date: Convert Unix epoch time to normal date
 
 [unixtime2date.fish](functions/unixtime2date.fish)
 
@@ -2737,7 +2753,7 @@ since January 1, 1970.
 Takes a Unix epoch time (number) and converts it
 back to human-friendly date.
 
-### (81) upgrade_pipx_and_uv: Upgrade packages installed with pipx and uv
+### (82) upgrade_pipx_and_uv: Upgrade packages installed with pipx and uv
 
 [upgrade_pipx_and_uv.fish](functions/upgrade_pipx_and_uv.fish)
 
@@ -2751,7 +2767,7 @@ back to human-friendly date.
 They have that nice feature that they can update all the packages
 that were installed with them. This script triggers this update procedure.
 
-### (82) ups: Updates / upgrades
+### (83) ups: Updates / upgrades
 
 [ups.fish](functions/ups.fish)
 
@@ -2766,7 +2782,7 @@ upgrade softwares installed with pipx and uv, etc. I cannot keep
 all the update commands in my head. This script helps me keep
 my system up-to-date without causing any mental overhead.
 
-### (83) use_ic: Create config.nims to use incremental compilation
+### (84) use_ic: Create config.nims to use incremental compilation
 
 [use_ic.fish](functions/use_ic.fish)
 
@@ -2781,7 +2797,7 @@ this setting. If the file doesn't exist, it'll be created.
 If it exists, then an info line will be printed on the screen.
 Incremental compilation is supported from Nim 2.4.0.
 
-### (84) ut: Run unittests on a D source file
+### (85) ut: Run unittests on a D source file
 
 [ut.fish](functions/ut.fish)
 
@@ -2794,7 +2810,7 @@ Incremental compilation is supported from Nim 2.4.0.
 
 Run unittests on the given D source code using `rdmd`.
 
-### (85) uv_venv: Call the `uv_venv` script
+### (86) uv_venv: Call the `uv_venv` script
 
 [uv_venv.fish](functions/uv_venv.fish)
 
@@ -2813,7 +2829,7 @@ The command uv venv creates `.venv/` in the project folder.
 This script creates the virt. env. in a separate folder (`~/.virtualenvs`), and in the project folder
 it creates a symbolic link called `.venv` that points on the virt. env. located in `~/.virtualenvs`.
 
-### (86) workspace: Identify the current workspace
+### (87) workspace: Identify the current workspace
 
 [workspace.fish](functions/workspace.fish)
 
@@ -2825,7 +2841,7 @@ Open Settings → Keyboard → Application Shortcuts, then add this command:
 
 Advantage: it works globally. Unfortunately, the terminal didn't recognize the Super key.
 
-### (87) xfce-info: Current XFCE version
+### (88) xfce-info: Current XFCE version
 
 [xfce-info.fish](functions/xfce-info.fish)
 
@@ -2838,7 +2854,7 @@ Starts a GUI application where you can check the version of your XFCE.
 
 Tip: the `fastfetch` command can also tell you this information in the command line.
 
-### (88) xrates: Currency rates of HUF, EUR and USD
+### (89) xrates: Currency rates of HUF, EUR and USD
 
 [xrates.fish](functions/xrates.fish)
 
@@ -2860,7 +2876,7 @@ that tracks reference exchange rates.
 
 You can pass an optional value to the function.
 
-### (89) y: Start yazi (and stay in the folder where you quit)
+### (90) y: Start yazi (and stay in the folder where you quit)
 
 [y.fish](functions/y.fish)
 
@@ -2875,7 +2891,7 @@ directory where you quit.
 
 Without this, you'd get back to the folder where you launched yazi.
 
-### (90) zig-info: My abbreviations for zig
+### (91) zig-info: My abbreviations for zig
 
 [zig-info.fish](functions/zig-info.fish)
 
@@ -2884,7 +2900,7 @@ Without this, you'd get back to the folder where you launched yazi.
     # print some info about its basic usage
 ```
 
-### (91) zoli: Check my friend's local time
+### (92) zoli: Check my friend's local time
 
 [zoli.fish](functions/zoli.fish)
 

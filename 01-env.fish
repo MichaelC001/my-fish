@@ -16,7 +16,8 @@ set -gx FISH_MYSCRIPTS_DIR "$FISH_DIR/myscripts"
 
 # set -gx EDITOR "micro"
 # set -gx EDITOR "nvim"
-set -gx EDITOR "moe"
+# set -gx EDITOR "moe"
+set -gx EDITOR "$FISH_BIN_DIR/myedit"  # moe in most cases, nvim in some special cases
 set -gx VIEWER $EDITOR
 set -gx VISUAL $EDITOR
 set -gx GIT_EDITOR $EDITOR
@@ -111,3 +112,6 @@ fish_add_path -P -a /opt/xc-basic3/bin/Linux
 # Zed editor
 # set -gx PATH "$PATH:/opt/zed.app/bin"
 fish_add_path -P -a /opt/zed.app/bin
+
+# Lean
+fish_add_path -P -a $HOME/.elan/bin
